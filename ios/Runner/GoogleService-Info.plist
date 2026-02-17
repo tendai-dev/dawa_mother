@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>103718044142-g4b29isddlg85vkab1cun85vfoi0814q.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.103718044142-g4b29isddlg85vkab1cun85vfoi0814q</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>103718044142-6k1a3imdb76vkj2pqafk0cfbk85bhmt6.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBp1thla9xl7LCd5qzXJzK-g3rlmy_Sc_Y</string>
+	<key>GCM_SENDER_ID</key>
+	<string>103718044142</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.mycompany.dawamom</string>
+	<key>PROJECT_ID</key>
+	<string>dawa-ca263</string>
+	<key>STORAGE_BUCKET</key>
+	<string>dawa-ca263.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:103718044142:ios:54076ac8c6f85140c30eff</string>
+</dict>
+</plist>

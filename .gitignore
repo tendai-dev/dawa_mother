@@ -1,0 +1,8 @@
+
+# Large files
+Archive.zip
+*.apk
+*.dill
+.dart_tool/
+build/
+lib/backend/.env.txt
